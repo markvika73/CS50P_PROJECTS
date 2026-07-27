@@ -1,5 +1,5 @@
-# Ask user for their name
-name = input("what's your name? ")
+x = int(input("what's x? "))
+y = int(input("what's y? "))
 
-# Say hello to user with greeting
-print("hello,", name)
+z = x + y
+print(z)
